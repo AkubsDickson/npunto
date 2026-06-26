@@ -1,0 +1,17 @@
+numpy
+pandas
+duckdb
+matplotlib
+seaborn
+plotly
+scikit-learn
+xgboost
+joblib
+faker
+jupyter
+nbformat
+nbclient
+ipykernel
+pyspark
+elasticsearch
+lightgbm
